@@ -3,11 +3,9 @@
 </p>
 
 <p align="center">
-  <b>Native hardware control suite for the OneXPlayer Sugar 1 on LineageOS 24 (Android 17).</b>
+  <b>Take full control of your OneXPlayer Sugar 1 on LineageOS 24 (Android 17).</b>
   <br />
-  Zero-RPM cooling · calibrated Quiet/Balanced/Performance profiles · 20 RGB firmware effects · virtual gamepad &amp; key mapping · Dual-Display Fusion.
-  <br />
-  Clean-room Kotlin + Jetpack Compose UI backed by a native C11 Magisk root daemon - zero stock Sugar Console code.
+  Built from scratch to replace the stock Sugar Console, this app puts quiet Zero-RPM cooling, tuned performance profiles, all 20 hardware RGB effects, gamepad remapping, and Dual-Display Fusion right at your fingertips.
 </p>
 
 <p align="center">

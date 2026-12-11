@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Upper lid shell: white OneXPlayer Sugar 1 wide 6.01" top display housing -->
+    <path
+        android:pathData="M2.6,1.5 H21.4 Q22.5,1.5 22.5,2.6 V10.4 Q22.5,11.1 21.8,11.1 H2.2 Q1.5,11.1 1.5,10.4 V2.6 Q1.5,1.5 2.6,1.5 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Top bezel speaker slits -->
+    <path
+        android:pathData="M3.25,2.2 H5.25 M18.75,2.2 H20.75"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="0.5"
+        android:strokeLineCap="round" />
+
+    <!-- Wide top display glass (no smiley face) -->
+    <path
+        android:pathData="M3.0,3.0 H21.0 Q21.5,3.0 21.5,3.5 V9.8 Q21.5,10.3 21.0,10.3 H3.0 Q2.5,10.3 2.5,9.8 V3.5 Q2.5,3.0 3.0,3.0 Z"
+        android:fillColor="#141C28" />
+
+    <!-- Subtle diagonal glass sheen on top display -->
+    <path
+        android:pathData="M14.25,3.0 H21.0 Q21.5,3.0 21.5,3.5 V9.8 Q21.5,10.3 21.0,10.3 H10.25 Z"
+        android:fillColor="#223044" />
+
+    <!-- Hinge shadow & hinge ears between upper lid and lower body -->
+    <path
+        android:pathData="M1.8,11.1 H22.2 V12.1 H1.8 Z"
+        android:fillColor="#334155" />
+    <path
+        android:pathData="M1.1,11.1 H2.1 V12.1 H1.1 Q0.75,12.1 0.75,11.6 Q0.75,11.1 1.1,11.1 Z M21.9,11.1 H22.9 Q23.25,11.1 23.25,11.6 Q23.25,12.1 22.9,12.1 H21.9 Z"
+        android:fillColor="#E2E8F0" />
+
+    <!-- Left white controller wing -->
+    <path
+        android:pathData="M1.5,12.1 H6.4 Q6.65,12.1 6.65,12.4 V22.2 Q6.65,22.5 6.4,22.5 H2.6 Q1.5,22.5 1.5,21.4 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Center white lower 3.92" display housing -->
+    <path
+        android:pathData="M7.35,12.1 H16.65 Q16.95,12.1 16.95,12.4 V22.2 Q16.95,22.5 16.65,22.5 H7.35 Q7.05,22.5 7.05,22.2 V12.4 Q7.05,12.1 7.35,12.1 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Right white controller wing -->
+    <path
+        android:pathData="M17.6,12.1 H22.5 V21.4 Q22.5,22.5 21.4,22.5 H17.6 Q17.35,22.5 17.35,22.2 V12.4 Q17.35,12.1 17.6,12.1 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Wing seam shadow lines -->
+    <path
+        android:pathData="M6.65,12.1 H7.05 V22.5 H6.65 Z M16.95,12.1 H17.35 V22.5 H16.95 Z"
+        android:fillColor="#475569" />
+
+    <!-- Compact square-ish lower display glass -->
+    <path
+        android:pathData="M8.3,12.9 H15.7 Q16.2,12.9 16.2,13.4 V20.4 Q16.2,20.9 15.7,20.9 H8.3 Q7.8,20.9 7.8,20.4 V13.4 Q7.8,12.9 8.3,12.9 Z"
+        android:fillColor="#141C28" />
+
+    <!-- Subtle diagonal glass sheen on lower display -->
+    <path
+        android:pathData="M13.2,12.9 H15.7 Q16.2,12.9 16.2,13.4 V20.4 Q16.2,20.9 15.7,20.9 H9.6 Z"
+        android:fillColor="#223044" />
+
+    <!-- Left wing: upper thumbstick (cyan LED ring + dark cap) -->
+    <path
+        android:pathData="M4.075,13.3 A1.375,1.375 0 1,0 4.075,16.05 A1.375,1.375 0 1,0 4.075,13.3 Z"
+        android:fillColor="#38BDF8" />
+    <path
+        android:pathData="M4.075,13.775 A0.9,0.9 0 1,0 4.075,15.575 A0.9,0.9 0 1,0 4.075,13.775 Z"
+        android:fillColor="#1E293B" />
+
+    <!-- Left wing: D-pad cross -->
+    <path
+        android:pathData="M4.075,17.35 V19.85 M2.825,18.6 H5.325"
+        android:strokeColor="#334155"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round" />
+
+    <!-- Left wing: bottom menu pill -->
+    <path
+        android:pathData="M3.2,21.15 H4.95"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="0.6"
+        android:strokeLineCap="round" />
+
+    <!-- Right wing: upper ABXY face buttons diamond -->
+    <path
+        android:pathData="M19.925,13.1 A0.475,0.475 0 1,0 19.925,14.05 A0.475,0.475 0 1,0 19.925,13.1 Z M19.925,15.3 A0.475,0.475 0 1,0 19.925,16.25 A0.475,0.475 0 1,0 19.925,15.3 Z M18.825,14.2 A0.475,0.475 0 1,0 18.825,15.15 A0.475,0.475 0 1,0 18.825,14.2 Z M21.025,14.2 A0.475,0.475 0 1,0 21.025,15.15 A0.475,0.475 0 1,0 21.025,14.2 Z"
+        android:fillColor="#334155" />
+
+    <!-- Right wing: lower thumbstick (cyan LED ring + dark cap) -->
+    <path
+        android:pathData="M19.925,17.225 A1.375,1.375 0 1,0 19.925,19.975 A1.375,1.375 0 1,0 19.925,17.225 Z"
+        android:fillColor="#38BDF8" />
+    <path
+        android:pathData="M19.925,17.7 A0.9,0.9 0 1,0 19.925,19.5 A0.9,0.9 0 1,0 19.925,17.7 Z"
+        android:fillColor="#1E293B" />
+
+    <!-- Right wing: bottom menu pill -->
+    <path
+        android:pathData="M19.05,21.15 H20.8"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="0.6"
+        android:strokeLineCap="round" />
+
+</vector>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Minimalist monochrome silhouette of the smiling Sugar 1 seated inside an
+     open-front toolbox tray (used for themed Android icons and foreground
+     service notification small icons). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Top toolbox carry handle -->
+    <path
+        android:pathData="M45,32 L45,28 Q45,25 48,25 L60,25 Q63,25 63,28 L63,32"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Sugar 1 monolithic upper + lower body silhouette -->
+    <path
+        android:pathData="M36,32 L72,32 Q75,32 75,35 L75,68 L33,68 L33,35 Q33,32 36,32 Z"
+        android:fillColor="#000000" />
+
+    <!-- Smiling face cut-out on top screen (evenodd via explicit screen cutout) -->
+    <path
+        android:pathData="M37,36 L71,36 L71,52 L37,52 Z M47,42 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 M61,42 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0"
+        android:fillType="evenOdd"
+        android:fillColor="#000000" />
+
+    <!-- Open-front toolbox tray base -->
+    <path
+        android:pathData="M28,58 L33,58 L33,69 L75,69 L75,58 L80,58 L78,77 Q77.5,80 74,80 L34,80 Q30.5,80 30,77 Z"
+        android:fillColor="#000000" />
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Deep matte slate background matching the Sugar 1 Toolbox emblem and dark
+     handheld launchers, contrasting cleanly against the terracotta tray and
+     cyan RGB highlights of the Sugar 1 foreground layer. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:pathData="M0,0h108v108h-108z"
+        android:fillColor="#121821" />
+</vector>

@@ -1,0 +1,12 @@
+# The helper runs in the magisk domain, which already reaches sysfs. All it
+# needs beyond that is to drop its port and token into the app's own files
+# directory.
+#
+# Nothing is granted to the app: it reaches the helper over loopback TCP and
+# reads a file the helper hands it, so it carries no SELinux rules and no
+# uid-derived policy.
+#
+# Deliberately narrow — the helper creates, writes and chmods exactly one
+# file. It never unlinks, renames or relabels anything.
+allow magisk app_data_file dir { search write add_name }
+allow magisk app_data_file file { create write open getattr setattr }

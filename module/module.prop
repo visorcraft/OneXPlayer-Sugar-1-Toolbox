@@ -1,0 +1,6 @@
+id=sugar-toolbox-helper
+name=Sugar 1 Toolbox Helper
+version=v26.12.9
+versionCode=261209
+author=visorcraft
+description=Root helper for the OneXPlayer Sugar 1 Toolbox. Owns the fan loop, reads the curated thermal zones, drives the RGB lighting controller, and serves the app over a loopback socket. Writes sysfs, the lighting device node, /data/adb and the app's own files directory, and nothing under /vendor. Removing it stops the daemon, hands the fan, bypass, frequency caps, power save, display state, mouse interface and overlay permission back to the system and deletes the saved settings; it leaves /data/adb/sugar-toolbox (the port-and-token file, lock, heartbeat, log and fan.conf) and the app's own copy of the port and token behind, and writes nothing to the lighting controller, so the LEDs keep the last state they were sent.

@@ -1,0 +1,46 @@
+# Build outputs and local SDK config
+build-android/
+dist/
+local.properties
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Local signing keys, credentials, and logs — never commit.
+*.key
+*.keystore
+*.jks
+*.p12
+*.pem
+*.pass
+*.log
+
+# Private local AI agent instructions and hidden tooling folders — never commit.
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+CODEX.md
+COPILOT.md
+CURSOR.md
+.agents/
+.aider*
+.amp/
+.claude/
+.cline/
+.clinerules
+.codex/
+.continue/
+.cursor/
+.cursorrules
+.gemini/
+.grok/
+.kilocode/
+.mcp.json
+.opencode/
+.qodo/
+.roo/
+.superpowers/
+.trae/
+.windsurf/
+.windsurfrules

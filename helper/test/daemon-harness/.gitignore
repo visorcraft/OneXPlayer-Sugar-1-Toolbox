@@ -1,0 +1,5 @@
+# Build artefacts and run output. The harness builds its scratch daemon and
+# its write-delay shim next to itself, and puts each run under runs/.
+runs/
+shim.so
+scratch_main.c

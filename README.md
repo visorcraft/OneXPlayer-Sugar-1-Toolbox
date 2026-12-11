@@ -7,7 +7,7 @@
   <br />
   Zero-RPM cooling · calibrated Quiet/Balanced/Performance profiles · 20 RGB firmware effects · virtual gamepad &amp; key mapping · Dual-Display Fusion.
   <br />
-  Clean-room Kotlin + Jetpack Compose UI backed by a native C11 Magisk root daemon — zero stock Sugar Console code.
+  Clean-room Kotlin + Jetpack Compose UI backed by a native C11 Magisk root daemon - zero stock Sugar Console code.
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
 
 ## Why Sugar 1 Toolbox?
 
-Stock Sugar Console (`com.oxp.onexconsole`, V1068) is an Android 14 privileged system app. On Android 17 / LineageOS 24 it installs only as an ordinary user app, and its key mapping (`InputManagerGlobal.monitorInput()`) and display switching (proprietary stock SystemUI service) no longer exist. **Sugar 1 Toolbox** is a clean-room replacement written from scratch using mechanisms that work reliably on Android 17 — nothing from the stock app or stock system image is included here.
+Stock Sugar Console (`com.oxp.onexconsole`, V1068) is an Android 14 privileged system app. On Android 17 / LineageOS 24 it installs only as an ordinary user app, and its key mapping (`InputManagerGlobal.monitorInput()`) and display switching (proprietary stock SystemUI service) no longer exist. **Sugar 1 Toolbox** is a clean-room replacement written from scratch using mechanisms that work reliably on Android 17 - nothing from the stock app or stock system image is included here.
 
 ---
 
@@ -46,20 +46,20 @@ Stock Sugar Console (`com.oxp.onexconsole`, V1068) is an Android 14 privileged s
 
 ### Cooling, power &amp; performance
 
-- **🌀 Fan &amp; Temperatures** — Live multi-zone thermal readout, Zero-RPM **Auto** (`0%` below `50 °C`), Zero-RPM **Quiet** (`0%` below `58 °C`, engaged automatically when Auto fan is paired with Quiet performance mode), **Quick** (`99%`) curves with `4 °C` step-down hysteresis, plus a manual duty slider. A hard temperature floor overrides any manual setting that is too low (`99%` at `80 °C`).
-- **⚡ Calibrated Performance Modes** — **Quiet**, **Balanced**, and **Performance**, calibrated per `SG8350P` CPU cluster and Adreno 750 GPU OPP corner (`v26.12.7+`), persisted and re-applied at boot. Each mode tunes 25 Qualcomm `pineapple` WALT, `input_boost`, `cpuctl` (`uclamp`), `cpu5`/`cpu7` `core_ctl`, DDR/LLCC `bwmon`, and Adreno `idle_timer` nodes with a 5-second drift guard across all three modes (never lifting a cap above Thermal Guard's `103 °C` emergency clamp) and full default restoration in `uninstall.sh`:
-  - **Quiet** — Enables Android Power Save, pauses Cortex-X4 (`cpu7/core_ctl/max_cpus=0`), disables `input_boost`, and caps below the DVFS voltage knee (`1.34 / 1.61 / 1.50 / 1.59 GHz`, `366 MHz` GPU) for silent Zero-RPM operation (`4.39 W` under load).
-  - **Balanced** — Targets the ~85% efficiency sweet spot (`1.80 / 2.44 / 2.25 / 2.63 GHz`, `680 MHz` GPU, `8.78 W`).
-  - **Performance** — Full unlocked clocks (`3.30 GHz` X4, `1050 MHz` GPU) with peak WALT/bwmon tuning.
-- **🔋 Power &amp; Battery** — Supervised bypass charging (automatically cleared if the charger is disconnected so the device is never stranded in bypass) and validated custom charge limits (`1–100%`).
+- **🌀 Fan &amp; Temperatures** - Live multi-zone thermal readout, Zero-RPM **Auto** (`0%` below `50 °C`), Zero-RPM **Quiet** (`0%` below `58 °C`, engaged automatically when Auto fan is paired with Quiet performance mode), **Quick** (`99%`) curves with `4 °C` step-down hysteresis, plus a manual duty slider. A hard temperature floor overrides any manual setting that is too low (`99%` at `80 °C`).
+- **⚡ Calibrated Performance Modes** - **Quiet**, **Balanced**, and **Performance**, calibrated per `SG8350P` CPU cluster and Adreno 750 GPU OPP corner (`v26.12.7+`), persisted and re-applied at boot. Each mode tunes 25 Qualcomm `pineapple` WALT, `input_boost`, `cpuctl` (`uclamp`), `cpu5`/`cpu7` `core_ctl`, DDR/LLCC `bwmon`, and Adreno `idle_timer` nodes with a 5-second drift guard across all three modes (never lifting a cap above Thermal Guard's `103 °C` emergency clamp) and full default restoration in `uninstall.sh`:
+  - **Quiet** - Enables Android Power Save, pauses Cortex-X4 (`cpu7/core_ctl/max_cpus=0`), disables `input_boost`, and caps below the DVFS voltage knee (`1.34 / 1.61 / 1.50 / 1.59 GHz`, `366 MHz` GPU) for silent Zero-RPM operation (`4.39 W` under load).
+  - **Balanced** - Targets the ~85% efficiency sweet spot (`1.80 / 2.44 / 2.25 / 2.63 GHz`, `680 MHz` GPU, `8.78 W`).
+  - **Performance** - Full unlocked clocks (`3.30 GHz` X4, `1050 MHz` GPU) with peak WALT/bwmon tuning.
+- **🔋 Power &amp; Battery** - Supervised bypass charging (automatically cleared if the charger is disconnected so the device is never stranded in bypass) and validated custom charge limits (`1–100%`).
 
 ### Lighting, controls &amp; dual-screen
 
-- **🌈 RGB Lighting (20 Hardware Effects)** — On/off toggle, 4 brightness steps, custom solid RGB color, all 20 hardware-verified HID firmware effects (`0x01`–`0x14`: 12 animated modes including 6 previously hidden animations, 7 blink modes, and Solid Pink), plus a raw effect-ID probe field.
-- **🎮 Gamepad &amp; Mouse Mode** — Grabs the built-in controller and re-emits through a clean virtual gamepad with ABXY swap, L1/L2 shoulder swap, symmetric stick deadzone, rapid fire, and stick-driven mouse mode (the module cleanly disables the dormant hardware mouse HID interface so a pointer appears only while mouse mode is enabled).
-- **⌨️ Key Mapping** — Remap any controller button to another gamepad button, a keyboard key, or a touch point on either internal display.
-- **🖥️ Display &amp; Dual-Display Fusion (`v26.12.9+`)** — Switch both panels, main only, or lower only; route apps per panel; and launch **Dual-Display Fusion** — a seamless `3400×1080` picture spanning both landscape panels (`2160×1080` top + `1240×1080` lower), rendered directly by the root helper's `FusionHost` (`SurfaceControl` layers, zero SystemUI replacement, zero app SELinux rules) with full touch forwarding, hide-picture stop confirmation via the top-left corner, and automatic teardown if the app exits.
-- **🎥 Floating Overlay &amp; Recording** — Always-available floating control console over games (top or lower panel) and top-panel screen recording.
+- **🌈 RGB Lighting (20 Hardware Effects)** - On/off toggle, 4 brightness steps, custom solid RGB color, all 20 hardware-verified HID firmware effects (`0x01`–`0x14`: 12 animated modes including 6 previously hidden animations, 7 blink modes, and Solid Pink), plus a raw effect-ID probe field.
+- **🎮 Gamepad &amp; Mouse Mode** - Grabs the built-in controller and re-emits through a clean virtual gamepad with ABXY swap, L1/L2 shoulder swap, symmetric stick deadzone, rapid fire, and stick-driven mouse mode (the module cleanly disables the dormant hardware mouse HID interface so a pointer appears only while mouse mode is enabled).
+- **⌨️ Key Mapping** - Remap any controller button to another gamepad button, a keyboard key, or a touch point on either internal display.
+- **🖥️ Display &amp; Dual-Display Fusion (`v26.12.9+`)** - Switch both panels, main only, or lower only; route apps per panel; and launch **Dual-Display Fusion** - a seamless `3400×1080` picture spanning both landscape panels (`2160×1080` top + `1240×1080` lower), rendered directly by the root helper's `FusionHost` (`SurfaceControl` layers, zero SystemUI replacement, zero app SELinux rules) with full touch forwarding, hide-picture stop confirmation via the top-left corner, and automatic teardown if the app exits.
+- **🎥 Floating Overlay &amp; Recording** - Always-available floating control console over games (top or lower panel) and top-panel screen recording.
 
 ---
 
@@ -141,6 +141,6 @@ scripts/package-release.sh
 
 ## License
 
-Licensed under the **GNU General Public License v3.0** ([`GPL-3.0-only`](https://spdx.org/licenses/GPL-3.0-only.html)) — see [`LICENSE`](LICENSE) for the full text.
+Licensed under the **GNU General Public License v3.0** ([`GPL-3.0-only`](https://spdx.org/licenses/GPL-3.0-only.html)) - see [`LICENSE`](LICENSE) for the full text.
 
 This is an independent clean-room utility and is not affiliated with or endorsed by OneXPlayer or One-Netbook.
